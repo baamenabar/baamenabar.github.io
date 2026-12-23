@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agustín Amenabar</title>
+<meta name="description" content="Página personal de Agustín Amenabar — Múnich. CV, GitHub y proyectos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1d24'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8e6e3' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9f7; --fg: #26282c; --muted: #6d727c; --card: #ffffff; --accent: #2b6cb0; --border: #e4e2dd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161b; --fg: #e8e6e3; --muted: #9aa0ab; --card: #1c1f27; --accent: #63a0e0; --border: #2a2e38; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: var(--bg); color: var(--fg);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    line-height: 1.6; padding: 24px;
+  }
+  main { max-width: 34rem; width: 100%; }
+  header { margin-bottom: 1.6rem; }
+  h1 { font-size: 2rem; margin: 0 0 .35rem; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 0; font-size: 1.02rem; }
+  ul.links { list-style: none; padding: 0; margin: 0; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--card); }
+  ul.links li + li { border-top: 1px solid var(--border); }
+  ul.links a {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: .85rem 1.1rem; color: inherit; text-decoration: none; font-size: .98rem;
+  }
+  ul.links a:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+  ul.links .label { font-weight: 600; }
+  ul.links .sub { color: var(--muted); font-size: .88rem; margin-left: .6rem; font-weight: 400; }
+  ul.links .arrow { color: var(--muted); }
+  footer { margin-top: 1.4rem; color: var(--muted); font-size: .85rem; }
+  a.footerlink { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Agustín Amenabar</h1>
+    <p class="tagline">Chileno en Múnich. Página personal y enlaces.</p>
+  </header>
+  <ul class="links">
+    <li><a href="https://iminabar.com/">
+      <span><span class="label">CV online</span><span class="sub">iminabar.com</span></span>
+      <span class="arrow">→</span></a></li>
+    <li><a href="https://github.com/baamenabar">
+      <span><span class="label">GitHub</span><span class="sub">github.com/baamenabar</span></span>
+      <span class="arrow">→</span></a></li>
+    <li><a href="https://langest.amenabar.de/">
+      <span><span class="label">Universo de Langest</span><span class="sub">mundo de juego de rol</span></span>
+      <span class="arrow">→</span></a></li>
+    <li><a href="mailto:baamenabar@gmail.com">
+      <span><span class="label">Email</span><span class="sub">baamenabar@gmail.com</span></span>
+      <span class="arrow">→</span></a></li>
+  </ul>
+  <footer>© 2026 Agustín Amenabar · <a class="footerlink" href="https://amenabar.de/">amenabar.de</a></footer>
+</main>
+</body>
+</html>
